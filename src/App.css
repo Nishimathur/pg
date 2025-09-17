@@ -1,0 +1,54 @@
+*{
+  margin: 0px;
+  padding: 0px;
+}
+body{
+  background-color: lightblue;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.passwordbox{
+  width: 350px;
+  border-radius: 0.2rem;
+  padding: 20px;
+  background-color: blueviolet;
+}
+.passwordin{
+  display: flex;
+
+}
+.passwordin input{
+  flex-basis: 80%;
+  padding: 5px;
+}
+.passwordin button{
+  flex-basis: 20%;
+  padding: 10px 0px ;
+}
+.passlenth{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0px;
+}
+.passlenth label
+{
+  width: 10rem;
+  color: white;
+}
+.passlenth input{
+  width: 60%;
+  padding: 10px 0px;
+}
+.passlenth #numberp{
+  width: 5rem;
+}
+.btn{
+  width: 100%;
+  padding: 10px 0px;
+  cursor: pointer;
+
+}
